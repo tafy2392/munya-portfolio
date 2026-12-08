@@ -1,7 +1,5 @@
 ---
-title: "Hello, I'm Munya"
+title: "Munyaradzi Tafirenyika"
 ---
 
-I design and build digital products that blend thoughtful UX, practical engineering, and clear communication. I enjoy turning ideas into polished experiences that help teams ship faster and users enjoy more.
-
-I work across product design, front-end implementation, and project delivery, with a focus on quality, accessibility, and measurable outcomes.
+Senior cloud infrastructure engineer with more than eight years of experience designing, building, and troubleshooting enterprise cloud and hybrid infrastructure. I work across AWS, Azure, Kubernetes, and VMware, with a focus on reliable platforms, automation, security, and cost-conscious architecture.

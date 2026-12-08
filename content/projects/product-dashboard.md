@@ -1,17 +1,13 @@
 ---
-title: "Product Dashboard"
+title: "Multi-project Cloud Platform"
 weight: 20
-description: "A business-facing dashboard designed to make operational data easier to understand."
+description: "AWS Kubernetes infrastructure and observability supporting more than 10 high-traffic projects."
 ---
 
-This project focused on turning a dense set of metrics and workflows into a clean dashboard that product and operations teams could use without friction.
+Designed and built distributed microservices infrastructure on AWS EKS to support more than 10 high-traffic projects.
 
-### Highlights
+### Platform improvements
 
-- Data-first design with clear information hierarchy
-- Focus on task completion and KPI visibility
-- Responsive UI patterns built for fast scanning
-
-### Outcome
-
-The dashboard simplified team decision making and removed noise from recurring reporting workflows.
+- Introduced Terraform for infrastructure as code and ArgoCD for GitOps delivery.
+- Reduced environment provisioning time from days to hours.
+- Configured Prometheus, Grafana, and ELK Stack for platform observability.

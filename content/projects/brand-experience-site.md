@@ -1,17 +1,18 @@
 ---
-title: "Brand Experience Site"
+title: "AWS EKS Platform Engineering"
 weight: 30
-description: "A marketing-focused site that translated a company concept into a clear digital story."
+description: "Production Kubernetes infrastructure and delivery automation for enterprise workloads."
 ---
 
-This brand experience project focused on creating a memorable first impression while communicating a business value proposition clearly and convincingly.
+Built and maintained production-grade Amazon EKS clusters, automating infrastructure and application delivery with AWS CDK, Terraform, GitHub Actions, and ArgoCD.
 
-### Highlights
+### Scope
 
-- Messaging tailored for a wider audience
-- Clear conversion pathways and trust signals
-- A cohesive visual identity and modular interface
+- Managed Helm deployments and containerized workloads across multiple environments.
+- Applied IAM least privilege, workload identities, and Open Policy Agent policies.
+- Implemented Prometheus, Grafana, and Loki monitoring, plus CloudWatch-to-Slack alerting.
 
-### Outcome
+### Outcomes
 
-The final experience made the offering easier to understand, more credible, and more memorable to prospective customers.
+- Reduced manual deployment effort by 50%.
+- Improved uptime by 15% quarter over quarter through monitoring and incident response.

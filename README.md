@@ -56,9 +56,3 @@ To build the production site locally:
 ```bash
 hugo --gc --minify
 ```
-
-## Suggested next steps
-
-- Replace placeholder email, phone, LinkedIn, and GitHub information
-- Add your real project case studies and resume
-- Upload a profile image to a `static/` asset and link it in your content

@@ -36,13 +36,26 @@ This repository contains a minimalist Hugo portfolio starter for a personal care
 
 ## Deploy to GitHub Pages
 
-Use either GitHub Pages with a Hugo build action or generate the static output locally:
+This repository includes a GitHub Actions workflow at `.github/workflows/hugo.yaml`.
+It builds the site with Hugo and deploys it to GitHub Pages whenever changes are
+pushed to `main`. You can also start a deployment from the Actions tab.
+
+To enable publishing:
+
+1. Push the repository to GitHub.
+2. In the repository, open **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Push a change to `main` or run **Deploy Hugo site to GitHub Pages** from the
+   **Actions** tab.
+
+The published site will be available at
+`https://tafy2392.github.io/munya-portfolio/`.
+
+To build the production site locally:
 
 ```bash
-hugo --minify
+hugo --gc --minify
 ```
-
-Then publish the generated `public/` directory through GitHub Pages or a deployment workflow.
 
 ## Suggested next steps
 
